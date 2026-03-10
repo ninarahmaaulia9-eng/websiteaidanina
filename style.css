@@ -1,0 +1,92 @@
+*{
+    margin:0;
+    padding:0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+.banner{
+    width: 100%;
+    height: 100vh;
+    background-image: rgb(0, 162, 255);
+    background-position: center;
+    background-size: center;
+}
+.navbar{
+    width: 90%;
+    padding: 30px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.logo{
+    width: 160px;
+    margin-top: -20px;
+    cursor: pointer;
+}
+.navbar ul li {
+    list-style: none;
+    display: inline-block;
+    margin: 20px;
+}
+.navbar ul li a{
+    text-decoration: none;
+    text-transform: uppercase;
+    color: rgb(147, 13, 224) ;
+    font-weight: 600;
+    padding: 15px;
+    margin-right: 5px;
+}
+li a:hover{
+    background: rgb(185, 39, 243);
+    transition: 0,5;
+}
+.navbar a:hover{
+    color: #a85c32;
+    background: rgb(0, 81, 255);
+}
+.content{
+    width: 100%;
+    position: absolute;
+    color: #07544f;
+    top: 45%;
+    transform: translateY(-50%);
+    text-align: center;
+}
+button{
+    width: 200px;
+    padding: 15px;
+    margin: 20px 5px;
+    text-align: center;
+    border-radius: 25px;
+    color: black;
+    border: 2px;
+    font-size: 20px;
+    cursor: pointer;
+    font-weight: 600;
+}
+button:hover{
+    background: #268740 (0, 155, 266);
+    transition: 0,5s;
+}
+button:hover{
+    color: #4d2f0e;
+}
+.banner video{
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    z-index: -1;
+}
+@media(min-aspect-ratio: 16/9){
+    .banner video{
+        width: 100px;
+        height: auto;
+    }
+}
+h3{
+    color: #033fe6;
+}
+h1{
+    color: #0427eb;
+}
